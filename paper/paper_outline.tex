@@ -1,8 +1,19 @@
 % VectorDB-Bench: Production-Oriented Benchmarking of Vector Databases
-% Paper Outline for Academic Submission
-% Author: Debu Sinha <debusinha2009@gmail.com>
+% Debu Sinha <debusinha2009@gmail.com>
+% December 2025
 
 \documentclass[sigconf]{acmart}
+
+% Remove ACM-specific conference metadata for arXiv preprint
+\setcopyright{none}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\pagestyle{plain}
+\settopmatter{printacmref=false}
+
+% Remove conference info
+\acmConference[arXiv Preprint]{arXiv Preprint}{December 2025}{}
+\acmYear{2025}
+\copyrightyear{2025}
 
 % Packages
 \usepackage{booktabs}
@@ -476,7 +487,10 @@ and informed technology selection.
 % ACKNOWLEDGMENTS
 % =============================================================================
 \begin{acks}
-[Optional acknowledgments]
+We thank the open-source communities behind Milvus, Qdrant, pgvector, Weaviate,
+and Chroma for their excellent documentation and responsive support during
+our evaluation. We also acknowledge the MS MARCO dataset team at Microsoft Research
+and the sentence-transformers library maintainers.
 \end{acks}
 
 % =============================================================================
