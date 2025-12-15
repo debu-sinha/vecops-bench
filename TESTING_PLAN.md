@@ -1,6 +1,7 @@
 # VecOps-Bench v2.0 - Industrial Strength Testing Plan
 
 **Target Venues**: SIGMOD, VLDB, ICDE
+**Novel Contribution**: First benchmark to measure temporal drift in vector databases
 **Core Thesis**: "Current benchmarks measure Day 1 speed; VecOps measures Day 2 survival."
 **Last Updated**: 2025-12-15
 
@@ -110,6 +111,7 @@ This benchmark differentiates from existing work (ann-benchmarks, VectorDBBench)
 > "HNSW graphs degrade under churn. Systems with background vacuuming (pgvector)
 > may remain stable, while others see recall drop from 95% to 80%."
 
+**This finding is the key novel contribution of the paper.**
 
 ---
 
@@ -244,3 +246,16 @@ Score = Recall@10 / Hourly Infrastructure Cost
 | `src/resilience/memory_pressure.py` | OOM testing |
 
 ---
+
+## Part 11: Success Criteria
+
+Success Criteria:
+
+- [ ] Demonstrate drift degradation that no prior paper has shown
+- [ ] Publish at SIGMOD/VLDB/ICDE (acceptance = peer validation)
+- [ ] Provide actionable guidance for practitioners
+- [ ] Open-source benchmark for community adoption
+
+---
+
+*Internal document - VecOps-Bench v2.0*
